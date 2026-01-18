@@ -43,6 +43,79 @@ nav>h1{
 .hamburger{
     display: none;
 }
+section{
+    border: 1px solid red;
+    max-width: 1036px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.banner-right{
+    border: 1px solid green;
+    width: 50%;
+    display: flex;
+    justify-content: end;
+    position: relative;
+}
+.banner-left{
+    border: 1px solid yellow;
+    width: 50%;
+}
+.bannner-header{
+    font-size: 4.9rem;
+    margin-bottom: 20px;
+}
+.banner-info{
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.5);
+}
+.banner-btn{
+    border: 1px solid red;
+    
+}
+ .btn{
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    border-radius: 42px;
+    padding: 15px;
+}
+.tooltip1{
+   position: absolute;
+   background-color: rgba(128, 128, 128, 0.302);
+  position: absolute;
+  right: -10%;
+  width: 193px;
+  height: 98px;
+  border-radius: 12px;
+  width: 193px;
+  height: 98px;
+  padding-left: 20px;
+  padding-top: 20px;
+  top: 17%;
+  right: -10%;
+}
+
+.ball{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #E6533C;
+}
+.tooltip2{
+  background-color: rgba(70, 68, 68, 0.302);
+  position: absolute;
+  padding: 20px;
+  border-radius: 12px;
+  left: 23%;
+  top: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
 
 
 
@@ -59,8 +132,23 @@ nav>h1{
     }
     .hamburger{
     display: inline;
-}
 
+}
+section{
+    flex-direction: column;
+}
+.banner-left,.banner-right{
+    width: 100%;
+}
+.banner-right>img{
+    width: 100%;
+}
+.tooltip1{
+    right: 50px;
+}
+.tooltip2{
+    left: 7%;
+}
 
     
 }
