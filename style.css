@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Inter", sans-serif;
+}
+body {
+  background-color: rgba(0, 0, 0, 1);
+  color: white;
+}
+
+nav{
+    max-width: 1060px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+nav>h1{
+    font-size: 46px;
+    color:#E6533C;
+    font-weight: 900;
+    font-style: italic;
+}
+.menu-container{
+    display: flex;
+    align-items: center;
+    gap: 47px;
+    border: 1px solid red;
+    padding: 4px;
+    border-radius: 39px;
+    border: 1px solid rgba(105, 103, 103, 0.567);
+}
+.home-btn{
+    background-color: #E6533C;
+    padding: 5px 10px;
+    border-radius: 46px;
+}
+.hamburger{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+/* responsive layout */
+@media screen and (max-width:768px) {
+    .menu-container{
+        display: none;
+    }
+    .hamburger{
+    display: inline;
+}
+
+
+    
+}
